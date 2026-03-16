@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+
+  :root {
+    --vc-bg: #f3f5f7;
+    --vc-surface: #ffffff;
+    --vc-surface-muted: #f8fafc;
+    --vc-border: #dbe2ea;
+    --vc-text: #111827;
+    --vc-text-muted: #5b6472;
+    --vc-brand: #0d9488;
+    --vc-brand-soft: #e6fffb;
+  }
+
+  body {
+    font-family: Manrope, "Segoe UI Variable Text", "Segoe UI", sans-serif;
+    background:
+      radial-gradient(circle at 5% -10%, #ffffff 0%, transparent 35%),
+      radial-gradient(circle at 95% 0%, #ddfbf7 0%, transparent 30%),
+      var(--vc-bg);
+    color: var(--vc-text);
+  }
+
+  ::selection {
+    background-color: #dbeafe;
+    color: #0f172a;
+  }
+}
+
+@layer components {
+  .vc-card {
+    @apply rounded-2xl border bg-white shadow-sm;
+    border-color: var(--vc-border);
+  }
+}
